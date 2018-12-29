@@ -1,5 +1,4 @@
-## Gracias al equipo de ES2015A y en especial a Guillem Pascual
-
+## Gracias al equipo de ES2015A
 A continuació s'explica de forma ràpida com utilitzar l'eina Git des de consola.
 
 Clonar el repositori
